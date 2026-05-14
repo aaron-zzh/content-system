@@ -1,0 +1,25 @@
+temp
+tmp
+dist/*
+blog/*
+!/blog/opc
+!/blog/dist
+temp.md
+node_modules
+.DS_Store
+.env
+
+# ppt
+assets/editor.pptx
+
+# claude 本地设置
+settings.local.json
+
+# python 虚拟环境
+.venv
+
+build
+
+# 暂不包含
+*.pdf
+*.html
